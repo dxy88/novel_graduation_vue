@@ -1,0 +1,9 @@
+button *,div *,html *{
+    cursor: url('../../components/icons/cursor.cur'), auto;
+}
+:root{
+    --register-bg: #84AF9B;
+}
+:root.isDark{
+    --register-bg:#1a1a1a;
+}
